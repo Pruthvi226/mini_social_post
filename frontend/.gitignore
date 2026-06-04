@@ -1,0 +1,6 @@
+.env
+node_modules/
+build/
+build-test/
+build-verify/
+.DS_Store
